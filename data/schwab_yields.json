@@ -3,28 +3,28 @@
   "publisher": "Charles Schwab",
   "yieldType": "7-day yield (with waivers)",
   "sourceUrl": "https://www.schwab.com/money-market-funds",
-  "asOfDate": "2026-12-10",
-  "retrievedAtUtc": "2026-12-11T05:54:34.655636+00:00",
+  "asOfDate": "2026-12-11",
+  "retrievedAtUtc": "2026-12-12T05:54:16.304828+00:00",
   "funds": [
     {
       "ticker": "SNVXX",
-      "yieldPct": 3.69
+      "yieldPct": 3.75
     },
     {
       "ticker": "SNSXX",
-      "yieldPct": 3.78
+      "yieldPct": 3.8
     },
     {
       "ticker": "SWTXX",
-      "yieldPct": 2.39
+      "yieldPct": 2.68
     },
     {
       "ticker": "SWYXX",
-      "yieldPct": 2.36
+      "yieldPct": 2.69
     },
     {
       "ticker": "SWKXX",
-      "yieldPct": 2.18
+      "yieldPct": 2.43
     }
   ],
   "retrieval": {
