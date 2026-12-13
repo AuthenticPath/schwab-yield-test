@@ -4,7 +4,7 @@
   "yieldType": "7-day yield (with waivers)",
   "sourceUrl": "https://www.schwab.com/money-market-funds",
   "asOfDate": "2026-12-11",
-  "retrievedAtUtc": "2026-12-12T05:54:16.304828+00:00",
+  "retrievedAtUtc": "2026-12-13T04:31:38.442002+00:00",
   "funds": [
     {
       "ticker": "SNVXX",
